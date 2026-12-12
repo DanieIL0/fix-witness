@@ -1,0 +1,6 @@
+<testsuite name="inventory" tests="2" failures="1">
+  <testcase classname="inventory" name="test_zero_is_available">
+    <failure type="AssertionError" message="expected 0, got missing"/>
+  </testcase>
+  <testcase classname="inventory" name="test_empty_input"/>
+</testsuite>

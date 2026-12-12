@@ -1,0 +1,16 @@
+{
+  "before": {
+    "environment": "python-3.11-demo",
+    "test_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "after": {
+    "environment": "python-3.11-demo",
+    "test_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "expected": [
+    {
+      "id": "inventory::test_zero_is_available",
+      "failure_contains": "expected 0, got missing"
+    }
+  ]
+}

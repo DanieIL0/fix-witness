@@ -1,0 +1,4 @@
+<testsuite name="inventory" tests="2" failures="0">
+  <testcase classname="inventory" name="test_zero_is_available"/>
+  <testcase classname="inventory" name="test_empty_input"/>
+</testsuite>
